@@ -25,6 +25,6 @@
     }
   ],
   "rewrites": [
-    { "source": "/((?!\.well-known|assets|logos|font-loader\.js|sitemap\.xml|robots\.txt).*)", "destination": "/index.html" }
+    { "source": "/((?!\\.well-known|assets|logos|font-loader\\.js|sitemap\\.xml|robots\\.txt).*)", "destination": "/index.html" }
   ]
 }
